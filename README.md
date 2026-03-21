@@ -1,2 +1,3 @@
-# fast-code-reviewer-jg3u
-Automated issue comment bot repository
+# Fast Code Reviewer Jg3U
+
+Automated issue comment bot repository.
